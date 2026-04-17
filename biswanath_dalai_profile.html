@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Biswanath Dalai — Executive Profile</title>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+:root{
+  --ink:#0a0a0f;--ink2:#1c1c2a;--ink3:#3a3a4a;
+  --muted:#6b6b7e;--muted2:#9898a8;
+  --surface:#f7f7f9;--surface2:#ffffff;
+  --border:#e2e2ea;--border2:#c8c8d8;
+  --accent:#2250f4;--accent-dark:#1740d4;--accent-light:#eff3ff;
+  --gold:#b8862a;--gold-bg:#fdf8ee;--gold-border:#e8d9b0;
+  --green:#059669;--green-bg:#f0fdf4;--green-border:#a7f3d0;
+  --teal:#0891b2;--teal-bg:#f0f9ff;--teal-border:#bae6fd;
+  --purple:#7c3aed;--purple-bg:#f5f3ff;--purple-border:#ddd6fe;
+  --navy:#0d1b3e;--navy2:#1a3a7c;
+  --orange:#ea580c;--orange-bg:#fff7ed;--orange-border:#fed7aa;
+}
+html{scroll-behavior:smooth;}
+body{font-family:'DM Sans',sans-serif;background:#f0f0f5;color:var(--ink);font-size:14px;line-height:1.6;-webkit-font-smoothing:antialiased;}
+
+/* HERO */
+.hero{background:var(--navy);position:relative;overflow:hidden;}
+.hero::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent,transparent 59px,rgba(255,255,255,.022) 60px),repeating-linear-gradient(0deg,transparent,transparent 59px,rgba(255,255,255,.022) 60px);}
+.hero::after{content:'';position:absolute;right:-100px;top:-100px;width:550px;height:550px;border-radius:50%;background:radial-gradient(circle,rgba(34,80,244,.2) 0%,transparent 65%);pointer-events:none;}
+.hero-inner{position:relative;z-index:1;max-width:1140px;margin:0 auto;padding:52px 40px 44px;display:grid;grid-template-columns:auto 1fr;gap:32px;align-items:start;}
+.avatar{width:100px;height:100px;border-radius:50%;flex-shrink:0;background:linear-gradient(135deg,var(--accent),#5a2df5);display:flex;align-items:center;justify-content:center;font-family:'EB Garamond',serif;font-size:36px;font-weight:500;color:#fff;border:3px solid rgba(255,255,255,.15);box-shadow:0 0 0 6px rgba(34,80,244,.18);}
+.hero-eyebrow{font-size:11px;font-weight:500;letter-spacing:2.5px;text-transform:uppercase;color:#22d3ee;margin-bottom:10px;}
+.hero-name{font-family:'EB Garamond',serif;font-size:50px;font-weight:500;color:#fff;line-height:1.05;letter-spacing:-.5px;margin-bottom:8px;}
+.hero-title{font-size:13.5px;color:rgba(255,255,255,.5);font-weight:300;margin-bottom:22px;}
+.hero-contacts{display:flex;flex-wrap:wrap;gap:8px 16px;}
+.hc{display:flex;align-items:center;gap:6px;font-size:12.5px;color:rgba(255,255,255,.65);text-decoration:none;transition:color .2s;}
+.hc:hover{color:#fff;}.hc svg{opacity:.4;flex-shrink:0;}.hc:hover svg{opacity:.9;}
+
+/* METRICS BAR */
+.mbar{background:var(--navy2);border-bottom:1px solid rgba(255,255,255,.07);}
+.mbar-inner{max-width:1140px;margin:0 auto;padding:0 40px;display:grid;grid-template-columns:repeat(4,1fr);}
+.mitem{padding:22px 0;text-align:center;border-right:1px solid rgba(255,255,255,.08);position:relative;transition:background .2s;}
+.mitem:last-child{border-right:none;}
+.mitem::after{content:'';position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:0;height:2px;background:var(--accent);border-radius:2px;transition:width .3s;}
+.mitem:hover::after{width:48px;}
+.mnum{font-family:'EB Garamond',serif;font-size:32px;font-weight:500;color:#fff;line-height:1;margin-bottom:3px;}
+.mnum sup{font-size:16px;color:#22d3ee;}
+.mlbl{font-size:10.5px;color:rgba(255,255,255,.38);letter-spacing:1.2px;text-transform:uppercase;}
+
+/* PAGE */
+.page{max-width:1140px;margin:0 auto;padding:32px 40px 80px;display:grid;grid-template-columns:1fr 340px;gap:24px;align-items:start;}
+
+/* CARD */
+.card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:24px 28px;margin-bottom:18px;position:relative;overflow:hidden;}
+.card:last-child{margin-bottom:0;}
+.card-accent{position:absolute;top:0;left:0;width:100%;height:3px;}
+.sec-lbl{font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:var(--muted2);font-weight:500;margin-bottom:18px;display:flex;align-items:center;gap:10px;}
+.sec-lbl::after{content:'';flex:1;height:1px;background:var(--border);}
+
+/* SUMMARY */
+.summary-q{font-family:'EB Garamond',serif;font-size:17px;font-style:italic;color:var(--ink2);line-height:1.8;border-left:3px solid var(--accent);padding:14px 18px;border-radius:0 6px 6px 0;background:var(--accent-light);}
+
+/* IMPACT GRID */
+.igrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
+.itile{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:14px 12px;text-align:center;transition:border-color .2s,transform .15s;}
+.itile:hover{border-color:var(--border2);transform:translateY(-2px);}
+.inum{font-family:'EB Garamond',serif;font-size:26px;font-weight:500;line-height:1;margin-bottom:5px;}
+.ilbl{font-size:11px;color:var(--muted);line-height:1.4;}
+
+/* EXPERIENCE */
+.exp-item{display:grid;grid-template-columns:32px 1fr;gap:0 16px;padding:18px 0;border-bottom:1px solid rgba(0,0,0,.04);}
+.exp-item:last-child{border-bottom:none;padding-bottom:0;}
+.exp-item:first-child{padding-top:0;}
+.edot-col{display:flex;flex-direction:column;align-items:center;}
+.edot{width:32px;height:32px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;}
+.eline{flex:1;width:1px;background:var(--border);margin:3px 0;}
+.exp-item:last-child .eline{display:none;}
+.erole{font-size:14.5px;font-weight:600;color:var(--ink);margin-bottom:2px;}
+.eco{font-size:12.5px;color:var(--accent);font-weight:500;margin-bottom:4px;}
+.ewhen{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;color:var(--muted2);margin-bottom:10px;}
+.ebullets{list-style:none;display:flex;flex-direction:column;gap:5px;}
+.ebullets li{font-size:13px;color:var(--ink3);padding-left:14px;position:relative;line-height:1.6;}
+.ebullets li::before{content:'';position:absolute;left:0;top:9px;width:6px;height:1px;background:var(--muted2);}
+.ebullets li strong{color:var(--ink);font-weight:500;}
+
+/* ADVISORY */
+.adv-item{display:flex;align-items:flex-start;gap:12px;padding:12px 0;border-bottom:1px solid rgba(0,0,0,.04);}
+.adv-item:first-child{padding-top:0;}.adv-item:last-child{border-bottom:none;padding-bottom:0;}
+.adv-ico{width:30px;height:30px;border-radius:8px;background:var(--accent-light);border:1px solid #d0dcff;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.adv-txt{font-size:13px;color:var(--ink3);line-height:1.55;}
+.adv-txt strong{color:var(--ink2);font-weight:600;}
+
+/* EARLIER */
+.earlier-row{display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-bottom:1px solid rgba(0,0,0,.04);font-size:13px;}
+.earlier-row:last-child{border-bottom:none;}
+.eco2{color:var(--ink2);font-weight:500;}.eyr{font-size:11px;color:var(--muted2);}
+
+/* ── SIDEBAR ── */
+
+/* LIVE PRODUCTS HEADER */
+.live-header{
+  background:var(--navy);
+  border-radius:12px;
+  padding:16px 20px;
+  margin-bottom:0;
+  display:flex;align-items:center;gap:10px;
+  border:1px solid rgba(255,255,255,.08);
+}
+.live-dot{width:8px;height:8px;border-radius:50%;background:#22d3ee;animation:blink 1.8s ease-in-out infinite;flex-shrink:0;}
+@keyframes blink{0%,100%{opacity:1;}50%{opacity:.3;}}
+.live-label{font-size:11px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;color:rgba(255,255,255,.7);}
+.live-sub{font-size:11px;color:rgba(255,255,255,.3);margin-left:auto;}
+
+/* VENTURE CARD */
+.venture{background:#fff;border:1px solid var(--border);border-radius:12px;margin-bottom:0;overflow:hidden;transition:border-color .2s,box-shadow .2s;}
+.venture:hover{border-color:var(--border2);box-shadow:0 4px 20px rgba(0,0,0,.06);}
+.venture-header{padding:16px 20px 12px;border-bottom:1px solid var(--border);display:flex;align-items:flex-start;gap:12px;}
+.venture-icon{width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-family:'EB Garamond',serif;font-size:15px;font-weight:600;flex-shrink:0;}
+.venture-name{font-size:15px;font-weight:600;color:var(--ink);line-height:1.2;margin-bottom:3px;}
+.venture-tag{display:inline-block;font-size:10.5px;font-weight:500;padding:2px 8px;border-radius:4px;letter-spacing:.3px;}
+.venture-tagline{font-size:12px;color:var(--muted);font-style:italic;margin-top:3px;}
+.venture-body{padding:12px 20px 16px;}
+.vfeatures{list-style:none;display:flex;flex-direction:column;gap:6px;margin-bottom:12px;}
+.vfeatures li{display:flex;align-items:flex-start;gap:8px;font-size:12.5px;color:var(--ink3);line-height:1.5;}
+.vf-dot{width:16px;height:16px;border-radius:4px;flex-shrink:0;margin-top:1px;display:flex;align-items:center;justify-content:center;}
+.venture-link{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:600;text-decoration:none;padding:6px 12px;border-radius:6px;border:1px solid;transition:opacity .2s;}
+.venture-link:hover{opacity:.8;}
+
+/* SHARED CLIENTS */
+.clients-card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:18px 20px;margin-bottom:0;}
+.clients-grid{display:flex;flex-wrap:wrap;gap:6px;}
+.client-chip{
+  display:flex;align-items:center;gap:6px;
+  background:var(--surface);border:1px solid var(--border);
+  border-radius:6px;padding:5px 10px;
+  font-size:11.5px;font-weight:500;color:var(--ink2);
+  transition:border-color .15s,background .15s;
+}
+.client-chip:hover{border-color:var(--border2);background:#fff;}
+.client-dot{width:6px;height:6px;border-radius:50%;flex-shrink:0;}
+
+/* WHY HIRE */
+.why-card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:20px;margin-bottom:0;}
+.why-item{display:flex;align-items:flex-start;gap:12px;padding:12px 0;border-bottom:1px solid rgba(0,0,0,.04);}
+.why-item:first-child{padding-top:0;}.why-item:last-child{border-bottom:none;padding-bottom:0;}
+.why-icon{width:34px;height:34px;border-radius:8px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:16px;}
+.why-head{font-size:13px;font-weight:600;color:var(--ink);margin-bottom:2px;}
+.why-sub{font-size:12px;color:var(--muted);line-height:1.5;}
+
+/* CAREER ARC */
+.arc-card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:20px;margin-bottom:0;}
+.arc-item{display:flex;gap:10px;align-items:flex-start;}
+.arc-spine{display:flex;flex-direction:column;align-items:center;flex-shrink:0;}
+.arc-dot{width:10px;height:10px;border-radius:50%;border:2px solid;flex-shrink:0;margin-top:3px;}
+.arc-line{width:1px;flex:1;min-height:16px;margin:2px 0;}
+.arc-item:last-child .arc-line{display:none;}
+.arc-yr{font-size:10.5px;color:var(--muted2);white-space:nowrap;padding-top:2px;min-width:36px;}
+.arc-body{padding-bottom:14px;}
+.arc-item:last-child .arc-body{padding-bottom:0;}
+.arc-role{font-size:12.5px;font-weight:600;color:var(--ink2);}
+.arc-co{font-size:11.5px;color:var(--muted);}
+.arc-badge{display:inline-block;font-size:10px;font-weight:600;padding:1px 7px;border-radius:4px;margin-top:3px;letter-spacing:.3px;}
+
+/* EDU */
+.edu-item{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid rgba(0,0,0,.04);}
+.edu-item:first-child{padding-top:0;}.edu-item:last-child{border-bottom:none;padding-bottom:0;}
+.edu-icon{width:36px;height:36px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-family:'EB Garamond',serif;font-size:12px;font-weight:600;flex-shrink:0;}
+.edu-deg{font-size:13px;font-weight:600;color:var(--ink);margin-bottom:1px;}
+.edu-inst{font-size:12px;color:var(--accent);}
+.edu-yr{font-size:11px;color:var(--muted2);margin-top:1px;}
+
+/* SKILLS */
+.skill-row{margin-bottom:12px;}.skill-row:last-child{margin-bottom:0;}
+.skill-hd{display:flex;justify-content:space-between;margin-bottom:5px;}
+.skill-name{font-size:12.5px;color:var(--ink3);font-weight:500;}
+.skill-pct{font-size:11px;color:var(--muted2);font-weight:500;}
+.skill-track{height:3px;background:var(--border);border-radius:2px;overflow:hidden;}
+.skill-fill{height:100%;border-radius:2px;background:linear-gradient(90deg,var(--accent),#06b6d4);}
+
+/* TAGS */
+.tag-group{margin-bottom:12px;}.tag-group:last-child{margin-bottom:0;}
+.tg-name{font-size:10px;text-transform:uppercase;letter-spacing:1.5px;color:var(--muted2);font-weight:600;margin-bottom:6px;}
+.tags{display:flex;flex-wrap:wrap;gap:5px;}
+.tag{font-size:11.5px;font-weight:500;padding:3px 9px;border-radius:5px;border:1px solid;}
+.tag.b{background:var(--accent-light);color:var(--accent-dark);border-color:#c8d8ff;}
+.tag.t{background:var(--teal-bg);color:var(--teal);border-color:var(--teal-border);}
+.tag.g{background:var(--gold-bg);color:var(--gold);border-color:var(--gold-border);}
+.tag.d{background:var(--surface);color:var(--ink3);border-color:var(--border);}
+
+/* STACK DIVIDER — groups sidebar sections */
+.stack{display:flex;flex-direction:column;gap:1px;border-radius:12px;overflow:hidden;border:1px solid var(--border);margin-bottom:18px;}
+.stack .venture{border-radius:0;border:none;border-bottom:1px solid var(--border);margin-bottom:0;}
+.stack .venture:last-child{border-bottom:none;}
+.stack .live-header{border-radius:0;border:none;border-bottom:1px solid rgba(255,255,255,.08);}
+
+/* FOOTER */
+.footer{background:var(--navy);padding:18px 40px;}
+.footer-inner{max-width:1140px;margin:0 auto;display:flex;align-items:center;justify-content:center;gap:20px;flex-wrap:wrap;}
+.fl{font-size:12px;color:rgba(255,255,255,.35);text-decoration:none;transition:color .2s;}
+.fl:hover{color:rgba(255,255,255,.75);}
+.fsep{color:rgba(255,255,255,.15);font-size:10px;}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px);}to{opacity:1;transform:translateY(0);}}
+.hero-inner{animation:fadeUp .6s ease both;}
+.mbar{animation:fadeUp .6s .12s ease both;}
+.page{animation:fadeUp .6s .24s ease both;}
+
+@media(max-width:860px){
+  .hero-inner{grid-template-columns:1fr;gap:18px;padding:32px 20px;}
+  .mbar-inner{grid-template-columns:repeat(2,1fr);padding:0 20px;}
+  .page{grid-template-columns:1fr;padding:20px;}
+  .hero-name{font-size:38px;}
+  .igrid{grid-template-columns:repeat(2,1fr);}
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-inner">
+    <div class="avatar">BD</div>
+    <div>
+      <p class="hero-eyebrow">Executive Profile &nbsp;·&nbsp; Bengaluru, India</p>
+      <h1 class="hero-name">Biswanath Dalai</h1>
+      <p class="hero-title">CEO &amp; Director General Candidate &nbsp;·&nbsp; Institution Builder &nbsp;·&nbsp; AI &amp; EdTech Strategist</p>
+      <div class="hero-contacts">
+        <a href="tel:+919565202020" class="hc"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8 19.79 19.79 0 01.09 1.2 2 2 0 012.07 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.18 6.18l1.27-.85a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>+91 9565202020</a>
+        <a href="mailto:biswa.dilbert@gmail.com" class="hc"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>biswa.dilbert@gmail.com</a>
+        <a href="https://linkedin.com/in/biswadalai" class="hc" target="_blank"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>linkedin.com/in/biswadalai</a>
+        <a href="https://dalai.in" class="hc" target="_blank"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>dalai.in</a>
+        <a href="mailto:biswa@dalai.in" class="hc"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>biswa@dalai.in</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- METRICS BAR -->
+<div class="mbar">
+  <div class="mbar-inner">
+    <div class="mitem"><div class="mnum">21<sup>+</sup></div><div class="mlbl">Years of Leadership</div></div>
+    <div class="mitem"><div class="mnum">$8M<sup>+</sup></div><div class="mlbl">ARR Delivered</div></div>
+    <div class="mitem"><div class="mnum">50<sup>+</sup></div><div class="mlbl">AI MVPs Shipped</div></div>
+    <div class="mitem"><div class="mnum">200<sup>+</sup></div><div class="mlbl">Brands Impacted</div></div>
+  </div>
+</div>
+
+<!-- PAGE -->
+<div class="page">
+
+  <!-- ── MAIN ── -->
+  <div>
+
+    <div class="card">
+      <div class="card-accent" style="background:linear-gradient(90deg,var(--accent),#06b6d4);"></div>
+      <div class="sec-lbl">Executive Summary</div>
+      <p class="summary-q">Visionary institutional leader with 21 years scaling organisations across AI, EdTech, E-commerce, and B2B SaaS — bridging industry, academia, and technology. Deep cross-sector credibility across Flipkart, Reliance Jio, and IndiaMart, combined with active engagement as visiting faculty and Professor of Practice at leading institutions.</p>
+    </div>
+
+    <div class="card">
+      <div class="sec-lbl">Select Impact Metrics</div>
+      <div class="igrid">
+        <div class="itile"><div class="inum" style="color:var(--accent)">428%</div><div class="ilbl">Lead conversion lift at Flipkart ANS Commerce</div></div>
+        <div class="itile"><div class="inum" style="color:var(--teal)">$5M+</div><div class="ilbl">ARR via enterprise sales leadership</div></div>
+        <div class="itile"><div class="inum" style="color:var(--gold)">200%</div><div class="ilbl">Revenue growth in 4 months at WareIQ (YC)</div></div>
+        <div class="itile"><div class="inum" style="color:var(--purple)">5×</div><div class="ilbl">Gross acquisition growth at IndiaMart</div></div>
+        <div class="itile"><div class="inum" style="color:var(--green)">50+</div><div class="ilbl">AI MVPs shipped via dalAI (avg 3.5 weeks)</div></div>
+        <div class="itile"><div class="inum" style="color:var(--accent)">30+</div><div class="ilbl">Active campuses on Gaplytiq platform</div></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="sec-lbl">Professional Experience</div>
+
+      <div class="exp-item">
+        <div class="edot-col"><div class="edot" style="background:#eff3ff;color:var(--accent);border:1.5px solid #c8d8ff;">✦</div><div class="eline"></div></div>
+        <div>
+          <div class="erole">Founder &amp; CEO</div>
+          <div class="eco">dalAI · AI Product Studio &nbsp;|&nbsp; Gaplytiq · AI Hiring Platform &nbsp;|&nbsp; Orbithyre · Enterprise Recruitment</div>
+          <div class="ewhen">Jun 2023 – Present &nbsp;·&nbsp; Bengaluru</div>
+          <ul class="ebullets">
+            <li>Founded Gaplytiq and Orbithyre — AI-driven hiring platforms live across <strong>30+ campuses</strong> with clients including JSW, Times Group, MagicBricks, Housing.com, and L&T SuFin.</li>
+            <li>Built and shipped <strong>50+ AI-powered MVPs</strong> for non-tech founders; avg 3.5-week time-to-market, 85% proceeding to seed fundraising.</li>
+            <li>Achieved <strong>130% revenue growth</strong> in Year 1; team of 23 consultants across India, US &amp; Southeast Asia.</li>
+            <li>Helped <strong>100+ D2C brands</strong> including BigBasket, Berger Paints, and GainScale optimise supply chain and go-to-market strategy.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="edot-col"><div class="edot" style="background:var(--teal-bg);color:var(--teal);border:1.5px solid var(--teal-border);">A</div><div class="eline"></div></div>
+        <div>
+          <div class="erole">Professor of Practice</div>
+          <div class="eco">Alliance University, Bengaluru</div>
+          <div class="ewhen">Mar 2025 – Present</div>
+          <ul class="ebullets"><li>Designed and delivered industry-aligned curriculum integrating AI strategy and enterprise technology for MBA cohorts.</li></ul>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="edot-col"><div class="edot" style="background:var(--teal-bg);color:var(--teal);border:1.5px solid var(--teal-border);">S</div><div class="eline"></div></div>
+        <div>
+          <div class="erole">Visiting Faculty — CRM &amp; E-commerce</div>
+          <div class="eco">SIBM Bangalore &nbsp;|&nbsp; Myra School of Business</div>
+          <div class="ewhen">Jan 2024 – Present</div>
+          <ul class="ebullets">
+            <li>Teaching CRM and E-commerce to 2nd Year MBA students; co-designed tech-enabled course modules.</li>
+            <li>Enhanced learning through industry case simulations, AI-tool integration, and live project mentorship.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="edot-col"><div class="edot" style="background:var(--orange-bg);color:var(--orange);border:1.5px solid var(--orange-border);">F</div><div class="eline"></div></div>
+        <div>
+          <div class="erole">Sr. Director &amp; Head of Sales</div>
+          <div class="eco">Flipkart Group (ANS Commerce)</div>
+          <div class="ewhen">Oct 2022 – Jun 2023 &nbsp;·&nbsp; Bengaluru</div>
+          <ul class="ebullets">
+            <li>Increased lead conversion rates by <strong>428%</strong> through data-driven sales transformation and team training.</li>
+            <li>Orchestrated enterprise sales delivering <strong>$5M ARR growth</strong> and 15% sequential revenue expansion.</li>
+            <li>Drove 22% revenue boost and 40% surge in sales productivity through cross-functional leadership.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="edot-col"><div class="edot" style="background:var(--green-bg);color:var(--green);border:1.5px solid var(--green-border);">W</div><div class="eline"></div></div>
+        <div>
+          <div class="erole">Head of Sales &amp; Growth (VP)</div>
+          <div class="eco">WareIQ (YC-backed SaaS)</div>
+          <div class="ewhen">Apr 2021 – Oct 2022 &nbsp;·&nbsp; Bengaluru</div>
+          <ul class="ebullets">
+            <li>Scaled ARR from <strong>$1M to $3M in 4 months</strong> (200% growth) by overhauling GTM processes.</li>
+            <li>Crafted D2C and e-commerce roadmaps for <strong>200+ brands</strong> across Fashion, Pharma, CPG, and Electronics.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="edot-col"><div class="edot" style="background:var(--gold-bg);color:var(--gold);border:1.5px solid var(--gold-border);">I</div><div class="eline"></div></div>
+        <div>
+          <div class="erole">AVP — Zonal Business Head</div>
+          <div class="eco">IndiaMart Intermesh Ltd.</div>
+          <div class="ewhen">Mar 2019 – Apr 2021 &nbsp;·&nbsp; Mumbai</div>
+          <ul class="ebullets">
+            <li>Achieved <strong>5× growth</strong> in gross acquisitions; reduced base churn below 5% — doubling top-line revenue.</li>
+            <li>Spearheaded B2B acquisition strategy across West India managing a large distributed team.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="edot-col"><div class="edot" style="background:var(--purple-bg);color:var(--purple);border:1.5px solid var(--purple-border);">K</div></div>
+        <div>
+          <div class="erole">Assistant Professor of Business Management</div>
+          <div class="eco">KIIT University, Bhubaneswar</div>
+          <div class="ewhen">Apr 2018 – Mar 2019</div>
+          <ul class="ebullets"><li>Taught B2B Management and CRM for MBA &amp; BBA students; guided placement strategy and mentorship.</li></ul>
+        </div>
+      </div>
+
+      <div style="margin-top:10px;background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:12px 16px;">
+        <div style="font-size:10px;text-transform:uppercase;letter-spacing:2px;color:var(--muted2);font-weight:600;margin-bottom:10px;">Earlier Career</div>
+        <div class="earlier-row"><span class="eco2">Reliance Jio — Enterprise Head</span><span class="eyr">Feb 2016 – Mar 2019</span></div>
+        <div class="earlier-row"><span class="eco2">Vodafone — Sr. Manager, SME Head</span><span class="eyr">Apr 2014 – Jan 2016</span></div>
+        <div class="earlier-row"><span class="eco2">HCL Infosystems — Zonal Manager</span><span class="eyr">Sep 2011 – Mar 2014</span></div>
+        <div class="earlier-row"><span class="eco2">Essar Group — Sr. Manager</span><span class="eyr">Jun 2009 – Aug 2011</span></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="sec-lbl">Advisory &amp; Recognition</div>
+      <div class="adv-item">
+        <div class="adv-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+        <div class="adv-txt"><strong>Advisor — FirstLanguage Technologies</strong> (Gen AI for enterprise): guided AI/ML product strategy, Jul–Oct 2024.</div>
+      </div>
+      <div class="adv-item">
+        <div class="adv-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div>
+        <div class="adv-txt"><strong>Expert Consultant</strong> — Global PE Firms on B2B Marketplace &amp; E-commerce Fulfillment (30+ hours logged).</div>
+      </div>
+      <div class="adv-item">
+        <div class="adv-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg></div>
+        <div class="adv-txt"><strong>Startup Mentor</strong> — Guided 50+ e-commerce enabler companies to 2× client acquisition within 6 months.</div>
+      </div>
+      <div class="adv-item">
+        <div class="adv-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></div>
+        <div class="adv-txt"><strong>Active SIBM Pune Alumni</strong> (Batch 2009) — leveraged for institution-building and professional network engagement.</div>
+      </div>
+    </div>
+
+    <!-- REQUEST A 1:1 MEETING FORM -->
+    <div class="card" id="contact">
+      <div class="card-accent" style="background:linear-gradient(90deg,var(--navy),var(--accent));"></div>
+      <div class="sec-lbl">Request a 1:1 Meeting</div>
+
+      <!-- INTRO ROW -->
+      <div style="display:flex;align-items:center;gap:16px;padding:14px 18px;background:var(--navy);border-radius:10px;margin-bottom:22px;">
+        <div style="width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--accent),#5a2df5);display:flex;align-items:center;justify-content:center;font-family:'EB Garamond',serif;font-size:18px;font-weight:500;color:#fff;flex-shrink:0;">BD</div>
+        <div>
+          <div style="font-size:13.5px;font-weight:600;color:#fff;">Biswanath Dalai</div>
+          <div style="font-size:12px;color:rgba(255,255,255,.45);margin-top:1px;">CEO &amp; Institution Builder &nbsp;·&nbsp; Bengaluru</div>
+        </div>
+        <div style="margin-left:auto;display:flex;align-items:center;gap:6px;background:rgba(34,211,238,.1);border:1px solid rgba(34,211,238,.25);border-radius:100px;padding:4px 10px;">
+          <div style="width:6px;height:6px;border-radius:50%;background:#22d3ee;animation:blink 1.8s ease-in-out infinite;"></div>
+          <span style="font-size:11px;color:#22d3ee;font-weight:600;letter-spacing:.5px;">Available</span>
+        </div>
+      </div>
+
+      <!-- WHO IS THIS FOR -->
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:22px;">
+        <div style="background:var(--gold-bg);border:1px solid var(--gold-border);border-radius:8px;padding:10px 12px;text-align:center;">
+          <div style="font-size:17px;margin-bottom:4px;">🏛️</div>
+          <div style="font-size:11px;font-weight:600;color:var(--gold);">Institutions</div>
+        </div>
+        <div style="background:var(--accent-light);border:1px solid #c8d8ff;border-radius:8px;padding:10px 12px;text-align:center;">
+          <div style="font-size:17px;margin-bottom:4px;">📈</div>
+          <div style="font-size:11px;font-weight:600;color:var(--accent);">Investors</div>
+        </div>
+        <div style="background:var(--green-bg);border:1px solid var(--green-border);border-radius:8px;padding:10px 12px;text-align:center;">
+          <div style="font-size:17px;margin-bottom:4px;">🎯</div>
+          <div style="font-size:11px;font-weight:600;color:var(--green);">Corporates</div>
+        </div>
+      </div>
+
+      <!-- FORM -->
+      <div id="meeting-form">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px;">
+          <div>
+            <label style="display:block;font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--muted2);margin-bottom:6px;">Full Name <span style="color:#e11d48;">*</span></label>
+            <input type="text" id="f-name" placeholder="Your name" style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:8px;font-size:13.5px;font-family:'DM Sans',sans-serif;color:var(--ink);background:#fff;outline:none;transition:border-color .2s;" onfocus="this.style.borderColor='var(--accent)'" onblur="this.style.borderColor='var(--border)'"/>
+          </div>
+          <div>
+            <label style="display:block;font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--muted2);margin-bottom:6px;">Email Address <span style="color:#e11d48;">*</span></label>
+            <input type="email" id="f-email" placeholder="you@company.com" style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:8px;font-size:13.5px;font-family:'DM Sans',sans-serif;color:var(--ink);background:#fff;outline:none;transition:border-color .2s;" onfocus="this.style.borderColor='var(--accent)'" onblur="this.style.borderColor='var(--border)'"/>
+          </div>
+        </div>
+
+        <div style="margin-bottom:12px;">
+          <label style="display:block;font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--muted2);margin-bottom:6px;">Mobile Number <span style="color:#e11d48;">*</span></label>
+          <input type="tel" id="f-mobile" placeholder="+91 98765 43210" style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:8px;font-size:13.5px;font-family:'DM Sans',sans-serif;color:var(--ink);background:#fff;outline:none;transition:border-color .2s;" onfocus="this.style.borderColor='var(--accent)'" onblur="this.style.borderColor='var(--border)'"/>
+        </div>
+
+        <div style="margin-bottom:12px;">
+          <label style="display:block;font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--muted2);margin-bottom:6px;">I am reaching out as <span style="color:#e11d48;">*</span></label>
+          <div style="display:flex;flex-wrap:wrap;gap:7px;" id="role-chips">
+            <button type="button" onclick="selectRole(this)" data-role="University / Institution" style="font-size:12px;font-weight:500;padding:6px 13px;border-radius:100px;border:1px solid var(--border);background:#fff;color:var(--ink3);cursor:pointer;transition:all .15s;">🏛️ University / Institution</button>
+            <button type="button" onclick="selectRole(this)" data-role="Investor / PE Firm" style="font-size:12px;font-weight:500;padding:6px 13px;border-radius:100px;border:1px solid var(--border);background:#fff;color:var(--ink3);cursor:pointer;transition:all .15s;">📈 Investor / PE Firm</button>
+            <button type="button" onclick="selectRole(this)" data-role="Corporate / CXO" style="font-size:12px;font-weight:500;padding:6px 13px;border-radius:100px;border:1px solid var(--border);background:#fff;color:var(--ink3);cursor:pointer;transition:all .15s;">🎯 Corporate / CXO</button>
+            <button type="button" onclick="selectRole(this)" data-role="Partnership / Collaboration" style="font-size:12px;font-weight:500;padding:6px 13px;border-radius:100px;border:1px solid var(--border);background:#fff;color:var(--ink3);cursor:pointer;transition:all .15s;">🤝 Partnership</button>
+            <button type="button" onclick="selectRole(this)" data-role="Other" style="font-size:12px;font-weight:500;padding:6px 13px;border-radius:100px;border:1px solid var(--border);background:#fff;color:var(--ink3);cursor:pointer;transition:all .15s;">💬 Other</button>
+          </div>
+          <input type="hidden" id="f-role" value=""/>
+        </div>
+
+        <div style="margin-bottom:20px;">
+          <label style="display:block;font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--muted2);margin-bottom:6px;">Subject / Message <span style="color:#e11d48;">*</span></label>
+          <textarea id="f-subject" placeholder="Briefly describe what you'd like to discuss..." rows="3" style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:8px;font-size:13.5px;font-family:'DM Sans',sans-serif;color:var(--ink);background:#fff;outline:none;resize:vertical;transition:border-color .2s;line-height:1.6;" onfocus="this.style.borderColor='var(--accent)'" onblur="this.style.borderColor='var(--border)'"></textarea>
+        </div>
+
+        <div id="form-error" style="display:none;font-size:12px;color:#e11d48;margin-bottom:12px;padding:8px 12px;background:#fff1f2;border:1px solid #fecdd3;border-radius:6px;"></div>
+
+        <button onclick="submitMeeting()" style="width:100%;padding:13px;background:var(--navy);color:#fff;border:none;border-radius:8px;font-size:14px;font-weight:600;font-family:'DM Sans',sans-serif;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;transition:background .2s;" onmouseover="this.style.background='var(--navy2)'" onmouseout="this.style.background='var(--navy)'">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          Request a 1:1 Meeting
+        </button>
+
+        <p style="font-size:11px;color:var(--muted2);text-align:center;margin-top:10px;">
+          Your details go directly to <strong>biswa@4thorbit.in</strong> · Usually responds within 24 hrs
+        </p>
+      </div>
+
+      <!-- SUCCESS STATE -->
+      <div id="form-success" style="display:none;text-align:center;padding:32px 20px;">
+        <div style="width:56px;height:56px;border-radius:50%;background:var(--green-bg);border:2px solid var(--green-border);display:flex;align-items:center;justify-content:center;margin:0 auto 16px;">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <div style="font-family:'EB Garamond',serif;font-size:22px;font-weight:500;color:var(--ink);margin-bottom:6px;">Request Sent!</div>
+        <div style="font-size:13px;color:var(--muted);line-height:1.6;">Thank you — Biswanath will get back to you at <span id="success-email" style="color:var(--accent);font-weight:500;"></span> within 24 hours.</div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- ── SIDEBAR ── -->
+  <div>
+
+    <!-- LIVE PRODUCTS / PLATFORMS -->
+    <div class="stack" style="margin-bottom:18px;">
+
+      <div class="live-header">
+        <div class="live-dot"></div>
+        <span class="live-label">Live Products &amp; Platforms</span>
+        <span class="live-sub">3 active</span>
+      </div>
+
+      <!-- DALAI -->
+      <div class="venture">
+        <div class="card-accent" style="background:linear-gradient(90deg,var(--accent),#6366f1);"></div>
+        <div class="venture-header">
+          <div class="venture-icon" style="background:var(--accent-light);color:var(--accent);">dA</div>
+          <div style="flex:1;">
+            <div class="venture-name">dalAI</div>
+            <span class="venture-tag" style="background:var(--accent-light);color:var(--accent-dark);border:1px solid #c8d8ff;">AI Product Studio</span>
+            <p class="venture-tagline">Turning non-tech founder ideas into live AI products — fast.</p>
+          </div>
+        </div>
+        <div class="venture-body">
+          <ul class="vfeatures">
+            <li><div class="vf-dot" style="background:var(--accent-light);"><svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>End-to-end MVP development from ideation to deployment in under 4 weeks</li>
+            <li><div class="vf-dot" style="background:var(--accent-light);"><svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>Specialises in EdTech, FinTech &amp; B2B SaaS AI integrations</li>
+            <li><div class="vf-dot" style="background:var(--accent-light);"><svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>85% of clients proceed to seed fundraising post-launch</li>
+          </ul>
+          <a href="https://dalai.in" target="_blank" class="venture-link" style="color:var(--accent);border-color:#c8d8ff;background:var(--accent-light);">
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+            dalai.in &nbsp;<svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M7 7h10v10"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- GAPLYTIQ -->
+      <div class="venture">
+        <div class="card-accent" style="background:linear-gradient(90deg,var(--teal),var(--green));"></div>
+        <div class="venture-header">
+          <div class="venture-icon" style="background:var(--teal-bg);color:var(--teal);">Gp</div>
+          <div style="flex:1;">
+            <div class="venture-name">Gaplytiq</div>
+            <span class="venture-tag" style="background:var(--teal-bg);color:var(--teal);border:1px solid var(--teal-border);">AI Career &amp; Campus Hiring</span>
+            <p class="venture-tagline">Build the perfect bridge between talent and opportunity.</p>
+          </div>
+        </div>
+        <div class="venture-body">
+          <ul class="vfeatures">
+            <li><div class="vf-dot" style="background:var(--teal-bg);"><svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="var(--teal)" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>Resume gap scanning, ATS optimisation &amp; AI-powered interview prep</li>
+            <li><div class="vf-dot" style="background:var(--teal-bg);"><svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="var(--teal)" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>Skill tests, career roadmaps &amp; placement tools for institutes</li>
+            <li><div class="vf-dot" style="background:var(--teal-bg);"><svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="var(--teal)" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>12,000+ success stories across 30+ partner campuses</li>
+          </ul>
+          <a href="https://www.gaplytiq.com" target="_blank" class="venture-link" style="color:var(--teal);border-color:var(--teal-border);background:var(--teal-bg);">
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+            gaplytiq.com &nbsp;<svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M7 7h10v10"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- ORBITHYRE -->
+      <div class="venture">
+        <div class="card-accent" style="background:linear-gradient(90deg,var(--purple),#ec4899);"></div>
+        <div class="venture-header">
+          <div class="venture-icon" style="background:var(--purple-bg);color:var(--purple);">Or</div>
+          <div style="flex:1;">
+            <div class="venture-name">Orbithyre</div>
+            <span class="venture-tag" style="background:var(--purple-bg);color:var(--purple);border:1px solid var(--purple-border);">Enterprise AI Recruitment</span>
+            <p class="venture-tagline">The new standard of hiring excellence for enterprises, agencies &amp; institutes.</p>
+          </div>
+        </div>
+        <div class="venture-body">
+          <ul class="vfeatures">
+            <li><div class="vf-dot" style="background:var(--purple-bg);"><svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="var(--purple)" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>Smart matching, AI interviews &amp; one-click multi-platform job posting</li>
+            <li><div class="vf-dot" style="background:var(--purple-bg);"><svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="var(--purple)" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>Serves companies, agencies, institutes &amp; job seekers on one platform</li>
+            <li><div class="vf-dot" style="background:var(--purple-bg);"><svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="var(--purple)" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>243,948+ candidates found · 32,902 AI interviews · 10,000+ hrs saved</li>
+          </ul>
+          <a href="https://www.orbithyre.com" target="_blank" class="venture-link" style="color:var(--purple);border-color:var(--purple-border);background:var(--purple-bg);">
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+            orbithyre.com &nbsp;<svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M7 7h10v10"/></svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- CLIENTS SERVED -->
+    <div class="clients-card" style="margin-bottom:18px;">
+      <div class="sec-lbl">Clients &amp; Partners Served</div>
+      <div class="clients-grid">
+        <div class="client-chip"><div class="client-dot" style="background:var(--orange);"></div>Flipkart</div>
+        <div class="client-chip"><div class="client-dot" style="background:#0ea5e9;"></div>Reliance Jio</div>
+        <div class="client-chip"><div class="client-dot" style="background:var(--green);"></div>IndiaMart</div>
+        <div class="client-chip"><div class="client-dot" style="background:#dc2626;"></div>Berger Paints</div>
+        <div class="client-chip"><div class="client-dot" style="background:#16a34a;"></div>BigBasket</div>
+        <div class="client-chip"><div class="client-dot" style="background:var(--purple);"></div>GainScale</div>
+        <div class="client-chip"><div class="client-dot" style="background:var(--gold);"></div>JSW Group</div>
+        <div class="client-chip"><div class="client-dot" style="background:#be185d;"></div>Times Group</div>
+        <div class="client-chip"><div class="client-dot" style="background:var(--teal);"></div>MagicBricks</div>
+        <div class="client-chip"><div class="client-dot" style="background:#7c3aed;"></div>Housing.com</div>
+        <div class="client-chip"><div class="client-dot" style="background:#b45309;"></div>L&T SuFin</div>
+        <div class="client-chip"><div class="client-dot" style="background:var(--muted2);"></div>WareIQ</div>
+        <div class="client-chip"><div class="client-dot" style="background:#0369a1;"></div>Vodafone</div>
+        <div class="client-chip"><div class="client-dot" style="background:var(--ink3);"></div>HCL</div>
+        <div class="client-chip"><div class="client-dot" style="background:#b91c1c;"></div>Essar Group</div>
+        <div class="client-chip"><div class="client-dot" style="background:var(--accent);"></div>PE Firms (30+ hrs)</div>
+      </div>
+    </div>
+
+    <!-- WHY BISWANATH -->
+    <div class="why-card" style="margin-bottom:18px;">
+      <div class="sec-lbl">Why Biswanath</div>
+      <div class="why-item">
+        <div class="why-icon" style="background:#fff8ec;border:1px solid var(--gold-border);">🏛️</div>
+        <div>
+          <div class="why-head">For Institutions &amp; Universities</div>
+          <div class="why-sub">21 years of cross-sector experience + active academic roles at Alliance, SIBM, Myra &amp; KIIT. Has designed curriculum, built placement pipelines, and mentored hundreds of students — not a first-timer in academia.</div>
+        </div>
+      </div>
+      <div class="why-item">
+        <div class="why-icon" style="background:var(--accent-light);border:1px solid #c8d8ff;">📈</div>
+        <div>
+          <div class="why-head">For Investors &amp; PE Firms</div>
+          <div class="why-sub">Founder with three live AI products, 130% Y1 growth, and a 23-person consulting org. Understands both the build side and the returns side of the table.</div>
+        </div>
+      </div>
+      <div class="why-item">
+        <div class="why-icon" style="background:var(--green-bg);border:1px solid var(--green-border);">🎯</div>
+        <div>
+          <div class="why-head">For Corporate Hiring &amp; CXOs</div>
+          <div class="why-sub">Scaled ARR $1M→$3M in 4 months. 428% lead conversion lift at Flipkart. Jio, IndiaMart, WareIQ pedigree. Delivers results, not just strategy.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CAREER ARC -->
+    <div class="arc-card" style="margin-bottom:18px;">
+      <div class="sec-lbl">Career Arc</div>
+      <div class="arc-item">
+        <div class="arc-spine"><div class="arc-dot" style="border-color:var(--accent);background:var(--accent);"></div><div class="arc-line" style="background:var(--border);"></div></div>
+        <div style="min-width:36px;font-size:10.5px;color:var(--muted2);padding-top:2px;">2023</div>
+        <div class="arc-body"><div class="arc-role">Founder &amp; CEO</div><div class="arc-co">dalAI · Gaplytiq · Orbithyre</div><span class="arc-badge" style="background:var(--accent-light);color:var(--accent);border:1px solid #c8d8ff;">Founder</span></div>
+      </div>
+      <div class="arc-item">
+        <div class="arc-spine"><div class="arc-dot" style="border-color:var(--orange);background:var(--orange-bg);"></div><div class="arc-line" style="background:var(--border);"></div></div>
+        <div style="min-width:36px;font-size:10.5px;color:var(--muted2);padding-top:2px;">2022</div>
+        <div class="arc-body"><div class="arc-role">Sr. Director, Sales</div><div class="arc-co">Flipkart (ANS Commerce)</div><span class="arc-badge" style="background:var(--orange-bg);color:var(--orange);border:1px solid var(--orange-border);">Enterprise</span></div>
+      </div>
+      <div class="arc-item">
+        <div class="arc-spine"><div class="arc-dot" style="border-color:var(--green);background:var(--green-bg);"></div><div class="arc-line" style="background:var(--border);"></div></div>
+        <div style="min-width:36px;font-size:10.5px;color:var(--muted2);padding-top:2px;">2021</div>
+        <div class="arc-body"><div class="arc-role">VP Sales &amp; Growth</div><div class="arc-co">WareIQ (YC-backed)</div><span class="arc-badge" style="background:var(--green-bg);color:var(--green);border:1px solid var(--green-border);">SaaS / YC</span></div>
+      </div>
+      <div class="arc-item">
+        <div class="arc-spine"><div class="arc-dot" style="border-color:var(--gold);background:var(--gold-bg);"></div><div class="arc-line" style="background:var(--border);"></div></div>
+        <div style="min-width:36px;font-size:10.5px;color:var(--muted2);padding-top:2px;">2019</div>
+        <div class="arc-body"><div class="arc-role">AVP, Zonal Business Head</div><div class="arc-co">IndiaMart Intermesh</div><span class="arc-badge" style="background:var(--gold-bg);color:var(--gold);border:1px solid var(--gold-border);">B2B</span></div>
+      </div>
+      <div class="arc-item">
+        <div class="arc-spine"><div class="arc-dot" style="border-color:var(--teal);background:var(--teal-bg);"></div><div class="arc-line" style="background:var(--border);"></div></div>
+        <div style="min-width:36px;font-size:10.5px;color:var(--muted2);padding-top:2px;">2016</div>
+        <div class="arc-body"><div class="arc-role">Enterprise Head</div><div class="arc-co">Reliance Jio</div><span class="arc-badge" style="background:var(--teal-bg);color:var(--teal);border:1px solid var(--teal-border);">Telecom</span></div>
+      </div>
+      <div class="arc-item">
+        <div class="arc-spine"><div class="arc-dot" style="border-color:var(--muted2);background:var(--surface);"></div></div>
+        <div style="min-width:36px;font-size:10.5px;color:var(--muted2);padding-top:2px;">2009</div>
+        <div class="arc-body" style="padding-bottom:0;"><div class="arc-role">MBA Graduate</div><div class="arc-co">SIBM Pune → Essar, Vodafone, HCL</div><span class="arc-badge" style="background:var(--surface);color:var(--muted);border:1px solid var(--border);">Foundation</span></div>
+      </div>
+    </div>
+
+    <!-- EDUCATION -->
+    <div class="card" style="margin-bottom:18px;">
+      <div class="sec-lbl">Education</div>
+      <div class="edu-item">
+        <div class="edu-icon" style="background:var(--accent-light);color:var(--accent);">MBA</div>
+        <div><div class="edu-deg">MBA, Marketing</div><div class="edu-inst">Symbiosis — SIBM, Pune</div><div class="edu-yr">2007 – 2009</div></div>
+      </div>
+      <div class="edu-item">
+        <div class="edu-icon" style="background:var(--teal-bg);color:var(--teal);">B.T</div>
+        <div><div class="edu-deg">B.Tech, Engineering</div><div class="edu-inst">NIT Karnataka, Surathkal</div><div class="edu-yr">1998 – 2002</div></div>
+      </div>
+    </div>
+
+    <!-- SKILLS -->
+    <div class="card" style="margin-bottom:18px;">
+      <div class="sec-lbl">Core Competencies</div>
+      <div class="skill-row"><div class="skill-hd"><span class="skill-name">Enterprise Sales &amp; Revenue Scaling</span><span class="skill-pct">97%</span></div><div class="skill-track"><div class="skill-fill" style="width:97%"></div></div></div>
+      <div class="skill-row"><div class="skill-hd"><span class="skill-name">Institutional Strategy &amp; Growth</span><span class="skill-pct">95%</span></div><div class="skill-track"><div class="skill-fill" style="width:95%"></div></div></div>
+      <div class="skill-row"><div class="skill-hd"><span class="skill-name">AI / EdTech Product Development</span><span class="skill-pct">92%</span></div><div class="skill-track"><div class="skill-fill" style="width:92%"></div></div></div>
+      <div class="skill-row"><div class="skill-hd"><span class="skill-name">Industry–Academia Partnerships</span><span class="skill-pct">90%</span></div><div class="skill-track"><div class="skill-fill" style="width:90%"></div></div></div>
+      <div class="skill-row"><div class="skill-hd"><span class="skill-name">P&amp;L Leadership &amp; Fundraising</span><span class="skill-pct">88%</span></div><div class="skill-track"><div class="skill-fill" style="width:88%"></div></div></div>
+    </div>
+
+    <!-- TECH TAGS -->
+    <div class="card">
+      <div class="sec-lbl">Technology &amp; Domain</div>
+      <div class="tag-group">
+        <div class="tg-name">AI &amp; Product</div>
+        <div class="tags"><span class="tag b">Generative AI</span><span class="tag b">LLMs</span><span class="tag b">NLP</span><span class="tag b">Computer Vision</span><span class="tag b">MVP Dev</span></div>
+      </div>
+      <div class="tag-group">
+        <div class="tg-name">Business Systems</div>
+        <div class="tags"><span class="tag t">ATS Platforms</span><span class="tag t">SaaS</span><span class="tag t">Salesforce</span><span class="tag t">GTM</span><span class="tag t">Data Analytics</span></div>
+      </div>
+      <div class="tag-group">
+        <div class="tg-name">EdTech &amp; Academia</div>
+        <div class="tags"><span class="tag g">Curriculum Design</span><span class="tag g">CRM</span><span class="tag g">Placement Strategy</span></div>
+      </div>
+      <div class="tag-group">
+        <div class="tg-name">Leadership</div>
+        <div class="tags"><span class="tag d">Institution Building</span><span class="tag d">C-Suite Mgmt</span><span class="tag d">Public Speaking</span></div>
+      </div>
+    </div>
+
+  </div><!-- /sidebar -->
+</div><!-- /page -->
+
+<!-- FOOTER -->
+<div class="footer">
+  <div class="footer-inner">
+    <a href="mailto:biswa.dilbert@gmail.com" class="fl">biswa.dilbert@gmail.com</a>
+    <span class="fsep">·</span>
+    <a href="https://dalai.in" class="fl" target="_blank">dalai.in</a>
+    <span class="fsep">·</span>
+    <a href="https://www.gaplytiq.com" class="fl" target="_blank">gaplytiq.com</a>
+    <span class="fsep">·</span>
+    <a href="https://www.orbithyre.com" class="fl" target="_blank">orbithyre.com</a>
+    <span class="fsep">·</span>
+    <a href="https://linkedin.com/in/biswadalai" class="fl" target="_blank">LinkedIn</a>
+    <span class="fsep">·</span>
+    <span style="font-size:12px;color:rgba(255,255,255,.2);">References &amp; portfolio available on request</span>
+  </div>
+</div>
+
+<script>
+function selectRole(btn){
+  document.querySelectorAll('#role-chips button').forEach(b=>{
+    b.style.background='#fff';
+    b.style.borderColor='var(--border)';
+    b.style.color='var(--ink3)';
+    b.style.fontWeight='500';
+  });
+  btn.style.background='var(--navy)';
+  btn.style.borderColor='var(--navy)';
+  btn.style.color='#fff';
+  btn.style.fontWeight='600';
+  document.getElementById('f-role').value=btn.getAttribute('data-role');
+}
+
+function submitMeeting(){
+  const name    = document.getElementById('f-name').value.trim();
+  const email   = document.getElementById('f-email').value.trim();
+  const mobile  = document.getElementById('f-mobile').value.trim();
+  const role    = document.getElementById('f-role').value;
+  const subject = document.getElementById('f-subject').value.trim();
+  const errBox  = document.getElementById('form-error');
+
+  // Validation
+  if(!name||!email||!mobile||!subject){
+    errBox.textContent='Please fill in all required fields.';
+    errBox.style.display='block';return;
+  }
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+    errBox.textContent='Please enter a valid email address.';
+    errBox.style.display='block';return;
+  }
+  if(!/^[0-9+\s\-()]{7,15}$/.test(mobile)){
+    errBox.textContent='Please enter a valid mobile number.';
+    errBox.style.display='block';return;
+  }
+  errBox.style.display='none';
+
+  // Here you can POST to your backend endpoint, e.g.:
+  // fetch('/api/meeting-request', { method:'POST', headers:{'Content-Type':'application/json'},
+  //   body: JSON.stringify({ name, email, mobile, role, subject, to:'biswa@4thorbit.in' }) })
+
+  // For now — show success state
+  document.getElementById('success-email').textContent=email;
+  document.getElementById('meeting-form').style.display='none';
+  document.getElementById('form-success').style.display='block';
+}
+</script>
+</body>
+</html>
