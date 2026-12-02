@@ -20,8 +20,8 @@
   --navy:#0d1b3e;--navy2:#1a3a7c;
   --orange:#ea580c;--orange-bg:#fff7ed;--orange-border:#fed7aa;
 }
-html{scroll-behavior:smooth;}
-body{font-family:'DM Sans',sans-serif;background:#f0f0f5;color:var(--ink);font-size:14px;line-height:1.6;-webkit-font-smoothing:antialiased;}
+html{scroll-behavior:smooth;overflow-x:hidden;}
+body{font-family:'DM Sans',sans-serif;background:#f0f0f5;color:var(--ink);font-size:14px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
 
 /* HERO */
 .hero{background:var(--navy);position:relative;overflow:hidden;}
@@ -49,6 +49,7 @@ body{font-family:'DM Sans',sans-serif;background:#f0f0f5;color:var(--ink);font-s
 
 /* PAGE */
 .page{max-width:1140px;margin:0 auto;padding:32px 40px 80px;display:grid;grid-template-columns:1fr 340px;gap:24px;align-items:start;}
+.page>div{min-width:0;}
 
 /* CARD */
 .card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:24px 28px;margin-bottom:18px;position:relative;overflow:hidden;}
@@ -205,12 +206,65 @@ body{font-family:'DM Sans',sans-serif;background:#f0f0f5;color:var(--ink);font-s
 .mbar{animation:fadeUp .6s .12s ease both;}
 .page{animation:fadeUp .6s .24s ease both;}
 
-@media(max-width:860px){
-  .hero-inner{grid-template-columns:1fr;gap:18px;padding:32px 20px;}
-  .mbar-inner{grid-template-columns:repeat(2,1fr);padding:0 20px;}
-  .page{grid-template-columns:1fr;padding:20px;}
-  .hero-name{font-size:38px;}
+/* MEETING FORM HELPERS */
+.meeting-intro{display:flex;align-items:center;gap:16px;padding:14px 18px;background:var(--navy);border-radius:10px;margin-bottom:22px;flex-wrap:wrap;}
+.audience-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:22px;}
+.form-row-2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px;}
+
+@media(max-width:960px){
+  .hero-inner{grid-template-columns:1fr;gap:18px;padding:36px 24px 32px;}
+  .mbar-inner{grid-template-columns:repeat(2,1fr);padding:0 24px;}
+  .mitem{padding:18px 8px;}
+  .mitem:nth-child(2n){border-right:none;}
+  .mitem:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.08);}
+  .page{grid-template-columns:1fr;padding:24px 24px 60px;gap:20px;}
+  .hero-name{font-size:40px;}
   .igrid{grid-template-columns:repeat(2,1fr);}
+  .footer{padding:18px 24px;}
+}
+
+@media(max-width:600px){
+  .hero-inner{padding:28px 16px 24px;gap:14px;}
+  .avatar{width:76px;height:76px;font-size:28px;}
+  .hero-eyebrow{font-size:10px;letter-spacing:1.8px;margin-bottom:8px;}
+  .hero-name{font-size:32px;}
+  .hero-title{font-size:12.5px;margin-bottom:16px;}
+  .hero-contacts{gap:8px 14px;}
+  .hc{font-size:12px;padding:2px 0;}
+  .mbar-inner{padding:0 16px;}
+  .mitem{padding:14px 6px;}
+  .mnum{font-size:26px;}
+  .mnum sup{font-size:14px;}
+  .mlbl{font-size:9.5px;letter-spacing:.8px;}
+  .page{padding:16px 14px 48px;gap:16px;}
+  .card{padding:18px 16px;border-radius:10px;margin-bottom:14px;}
+  .sec-lbl{margin-bottom:14px;}
+  .summary-q{font-size:15.5px;line-height:1.7;padding:12px 14px;}
+  .igrid{gap:8px;}
+  .itile{padding:12px 8px;}
+  .inum{font-size:22px;}
+  .ilbl{font-size:10.5px;}
+  .exp-item{grid-template-columns:26px 1fr;gap:0 12px;padding:14px 0;}
+  .edot{width:26px;height:26px;font-size:10px;}
+  .erole{font-size:14px;}
+  .eco{font-size:12px;}
+  .earlier-row{flex-direction:column;align-items:flex-start;gap:2px;padding:8px 0;}
+  .meeting-intro{padding:12px 14px;gap:10px 12px;margin-bottom:16px;}
+  .audience-grid{gap:6px;margin-bottom:16px;}
+  .audience-grid>div{padding:8px 6px !important;}
+  .form-row-2{grid-template-columns:1fr;gap:12px;}
+  #meeting-form input[type="text"],
+  #meeting-form input[type="email"],
+  #meeting-form input[type="tel"],
+  #meeting-form textarea{font-size:16px !important;}
+  .live-header{padding:14px 16px;}
+  .live-label{letter-spacing:1.5px;font-size:10.5px;}
+  .venture-header{padding:14px 16px 10px;}
+  .venture-body{padding:12px 16px 14px;}
+  .clients-card,.why-card,.arc-card{padding:16px;}
+  .stack,.clients-card,.why-card,.arc-card{margin-bottom:14px !important;}
+  .footer{padding:16px;}
+  .footer-inner{gap:8px 12px;}
 }
 </style>
 </head>
@@ -395,7 +449,7 @@ body{font-family:'DM Sans',sans-serif;background:#f0f0f5;color:var(--ink);font-s
       <div class="sec-lbl">Request a 1:1 Meeting</div>
 
       <!-- INTRO ROW -->
-      <div style="display:flex;align-items:center;gap:16px;padding:14px 18px;background:var(--navy);border-radius:10px;margin-bottom:22px;">
+      <div class="meeting-intro">
         <div style="width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--accent),#5a2df5);display:flex;align-items:center;justify-content:center;font-family:'EB Garamond',serif;font-size:18px;font-weight:500;color:#fff;flex-shrink:0;">BD</div>
         <div>
           <div style="font-size:13.5px;font-weight:600;color:#fff;">Biswanath Dalai</div>
@@ -408,7 +462,7 @@ body{font-family:'DM Sans',sans-serif;background:#f0f0f5;color:var(--ink);font-s
       </div>
 
       <!-- WHO IS THIS FOR -->
-      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:22px;">
+      <div class="audience-grid">
         <div style="background:var(--gold-bg);border:1px solid var(--gold-border);border-radius:8px;padding:10px 12px;text-align:center;">
           <div style="font-size:17px;margin-bottom:4px;">🏛️</div>
           <div style="font-size:11px;font-weight:600;color:var(--gold);">Institutions</div>
@@ -425,7 +479,7 @@ body{font-family:'DM Sans',sans-serif;background:#f0f0f5;color:var(--ink);font-s
 
       <!-- FORM -->
       <div id="meeting-form">
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px;">
+        <div class="form-row-2">
           <div>
             <label style="display:block;font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--muted2);margin-bottom:6px;">Full Name <span style="color:#e11d48;">*</span></label>
             <input type="text" id="f-name" placeholder="Your name" style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:8px;font-size:13.5px;font-family:'DM Sans',sans-serif;color:var(--ink);background:#fff;outline:none;transition:border-color .2s;" onfocus="this.style.borderColor='var(--accent)'" onblur="this.style.borderColor='var(--border)'"/>
@@ -444,6 +498,7 @@ body{font-family:'DM Sans',sans-serif;background:#f0f0f5;color:var(--ink);font-s
         <div style="margin-bottom:12px;">
           <label style="display:block;font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--muted2);margin-bottom:6px;">I am reaching out as <span style="color:#e11d48;">*</span></label>
           <div style="display:flex;flex-wrap:wrap;gap:7px;" id="role-chips">
+            <button type="button" onclick="selectRole(this)" data-role="Consulting / Advisory" style="font-size:12px;font-weight:500;padding:6px 13px;border-radius:100px;border:1px solid var(--border);background:#fff;color:var(--ink3);cursor:pointer;transition:all .15s;">💼 Consulting / Advisory</button>
             <button type="button" onclick="selectRole(this)" data-role="University / Institution" style="font-size:12px;font-weight:500;padding:6px 13px;border-radius:100px;border:1px solid var(--border);background:#fff;color:var(--ink3);cursor:pointer;transition:all .15s;">🏛️ University / Institution</button>
             <button type="button" onclick="selectRole(this)" data-role="Investor / PE Firm" style="font-size:12px;font-weight:500;padding:6px 13px;border-radius:100px;border:1px solid var(--border);background:#fff;color:var(--ink3);cursor:pointer;transition:all .15s;">📈 Investor / PE Firm</button>
             <button type="button" onclick="selectRole(this)" data-role="Corporate / CXO" style="font-size:12px;font-weight:500;padding:6px 13px;border-radius:100px;border:1px solid var(--border);background:#fff;color:var(--ink3);cursor:pointer;transition:all .15s;">🎯 Corporate / CXO</button>
@@ -460,7 +515,7 @@ body{font-family:'DM Sans',sans-serif;background:#f0f0f5;color:var(--ink);font-s
 
         <div id="form-error" style="display:none;font-size:12px;color:#e11d48;margin-bottom:12px;padding:8px 12px;background:#fff1f2;border:1px solid #fecdd3;border-radius:6px;"></div>
 
-        <button onclick="submitMeeting()" style="width:100%;padding:13px;background:var(--navy);color:#fff;border:none;border-radius:8px;font-size:14px;font-weight:600;font-family:'DM Sans',sans-serif;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;transition:background .2s;" onmouseover="this.style.background='var(--navy2)'" onmouseout="this.style.background='var(--navy)'">
+        <button id="submit-btn" type="button" onclick="submitMeeting()" style="width:100%;padding:13px;background:var(--navy);color:#fff;border:none;border-radius:8px;font-size:14px;font-weight:600;font-family:'DM Sans',sans-serif;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;transition:background .2s;" onmouseover="this.style.background='var(--navy2)'" onmouseout="this.style.background='var(--navy)'">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
           Request a 1:1 Meeting
         </button>
@@ -732,13 +787,14 @@ function selectRole(btn){
   document.getElementById('f-role').value=btn.getAttribute('data-role');
 }
 
-function submitMeeting(){
+async function submitMeeting(){
   const name    = document.getElementById('f-name').value.trim();
   const email   = document.getElementById('f-email').value.trim();
   const mobile  = document.getElementById('f-mobile').value.trim();
   const role    = document.getElementById('f-role').value;
   const subject = document.getElementById('f-subject').value.trim();
   const errBox  = document.getElementById('form-error');
+  const btn     = document.getElementById('submit-btn');
 
   // Validation
   if(!name||!email||!mobile||!subject){
@@ -755,14 +811,31 @@ function submitMeeting(){
   }
   errBox.style.display='none';
 
-  // Here you can POST to your backend endpoint, e.g.:
-  // fetch('/api/meeting-request', { method:'POST', headers:{'Content-Type':'application/json'},
-  //   body: JSON.stringify({ name, email, mobile, role, subject, to:'biswa@4thorbit.in' }) })
+  const originalBtnHtml = btn.innerHTML;
+  btn.disabled = true;
+  btn.style.opacity = '0.7';
+  btn.textContent = 'Sending request...';
 
-  // For now — show success state
-  document.getElementById('success-email').textContent=email;
-  document.getElementById('meeting-form').style.display='none';
-  document.getElementById('form-success').style.display='block';
+  try {
+    const res = await fetch('/api/meeting-request', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ name, email, mobile, role, subject })
+    });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok || !data.ok) {
+      throw new Error(data.error || 'Could not submit request. Please try again.');
+    }
+    document.getElementById('success-email').textContent = email;
+    document.getElementById('meeting-form').style.display = 'none';
+    document.getElementById('form-success').style.display = 'block';
+  } catch (err) {
+    errBox.textContent = err.message || 'Network error. Please try again.';
+    errBox.style.display = 'block';
+    btn.disabled = false;
+    btn.style.opacity = '1';
+    btn.innerHTML = originalBtnHtml;
+  }
 }
 </script>
 </body>
