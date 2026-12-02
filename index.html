@@ -211,6 +211,13 @@ body{font-family:'DM Sans',sans-serif;background:#f0f0f5;color:var(--ink);font-s
 .audience-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:22px;}
 .form-row-2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px;}
 
+@media(max-width:1140px){
+  .hero-inner{padding:44px 28px 38px;}
+  .mbar-inner{padding:0 28px;}
+  .page{padding:28px 28px 64px;grid-template-columns:1fr 300px;gap:20px;}
+  .footer{padding:18px 28px;}
+}
+
 @media(max-width:960px){
   .hero-inner{grid-template-columns:1fr;gap:18px;padding:36px 24px 32px;}
   .mbar-inner{grid-template-columns:repeat(2,1fr);padding:0 24px;}
@@ -265,6 +272,12 @@ body{font-family:'DM Sans',sans-serif;background:#f0f0f5;color:var(--ink);font-s
   .stack,.clients-card,.why-card,.arc-card{margin-bottom:14px !important;}
   .footer{padding:16px;}
   .footer-inner{gap:8px 12px;}
+}
+
+@media(max-width:380px){
+  .hero-name{font-size:28px;}
+  .igrid{grid-template-columns:1fr;}
+  .audience-grid{grid-template-columns:1fr;}
 }
 </style>
 </head>
