@@ -1,0 +1,171 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text",
+    system-ui, "Helvetica Neue", Arial, sans-serif;
+
+  --color-paper: #f8f5ef;
+  --color-cream: #fbfaf9;
+  --color-ink: #171717;
+  --color-ink-2: #3a3a3a;
+  --color-ink-3: #6b6b6b;
+  --color-orange: #f19a48;
+  --color-yellow: #ffca4e;
+  --color-coral: #f4b7a5;
+  --color-sage: #e7e9d9;
+  --color-blue: #658cff;
+  --color-red: #eb594f;
+  --color-line: hsl(220 11% 88%);
+  --color-fill: hsl(220 12% 94%);
+  --color-canvas: hsl(220 14% 96%);
+  --color-dot: #dadde1;
+
+  --radius-card: 22px;
+  --radius-row: 12px;
+  --radius-control: 10px;
+
+  --shadow-panel: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px -12px rgba(0, 0, 0, 0.12);
+  --shadow-pop: 0 6px 18px rgba(15, 23, 42, 0.1), 0 28px 64px -34px rgba(15, 23, 42, 0.28);
+
+  --ease-ui: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+
+  .lenis.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+  }
+
+  body {
+    margin: 0;
+    font-family: var(--font-sans);
+    background: var(--color-canvas);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background: color-mix(in srgb, var(--color-orange) 45%, transparent);
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  button {
+    font-family: inherit;
+  }
+}
+
+@layer components {
+  .canvas-grid {
+    background-color: var(--color-canvas);
+    background-image: radial-gradient(var(--color-dot) 1.1px, transparent 1.1px);
+    background-size: 22px 22px;
+  }
+
+  .canvas-grid-soft {
+    background-image: radial-gradient(rgba(180, 184, 192, 0.55) 1px, transparent 1px);
+    background-size: 20px 20px;
+    opacity: 0.55;
+  }
+
+  .map-experience {
+    background: var(--color-canvas);
+  }
+
+  .map-anchor {
+    width: 100%;
+    pointer-events: none;
+  }
+}
+
+@layer utilities {
+  .display-hero {
+    font-size: clamp(2.75rem, 7.5vw, 5.75rem);
+    line-height: 0.95;
+    letter-spacing: -0.045em;
+    font-weight: 700;
+  }
+
+  .display-section {
+    font-size: clamp(2.25rem, 5.5vw, 4.5rem);
+    line-height: 1.02;
+    letter-spacing: -0.04em;
+    font-weight: 700;
+  }
+
+  .label-meta {
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  .body-lead {
+    font-size: clamp(1rem, 1.6vw, 1.2rem);
+    line-height: 1.55;
+    font-weight: 450;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (max-width: 900px) {
+  .map-viewport {
+    height: auto !important;
+    min-height: 100%;
+    overflow: visible !important;
+  }
+
+  .map-viewport [data-map-stage],
+  .map-viewport [data-emerge] {
+    display: none !important;
+  }
+
+  .map-viewport [data-overlay] {
+    position: relative !important;
+    inset: auto !important;
+    opacity: 1 !important;
+    pointer-events: auto !important;
+    overflow: visible !important;
+  }
+
+  .map-scroll-track {
+    display: none !important;
+  }
+}

@@ -37,9 +37,6 @@ app.use(
 );
 app.use(express.json({ limit: '100kb' }));
 
-// Serve the static portfolio from the same origin
-app.use(express.static(path.resolve(__dirname)));
-
 app.get('/api/health', (_req, res) => {
   res.json({ ok: true, service: 'portfolio-backend' });
 });
@@ -97,7 +94,6 @@ app.post('/api/meeting-request', async (req, res) => {
   }
 });
 
-// Admin endpoint to inspect stored consulting requests
 app.get('/api/consultations', (req, res) => {
   const configuredKey = process.env.ADMIN_API_KEY;
   if (!configuredKey || req.get('x-api-key') !== configuredKey) {
@@ -105,6 +101,15 @@ app.get('/api/consultations', (req, res) => {
   }
   const limit = Math.min(Math.max(Number(req.query.limit || 50), 1), 200);
   return res.json({ ok: true, items: listConsultations(limit) });
+});
+
+const distPath = path.resolve(__dirname, 'dist');
+app.use(express.static(distPath));
+app.get('*', (req, res, next) => {
+  if (req.path.startsWith('/api')) return next();
+  res.sendFile(path.join(distPath, 'index.html'), (err) => {
+    if (err) next();
+  });
 });
 
 app.listen(PORT, () => {
