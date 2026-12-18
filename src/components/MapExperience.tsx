@@ -40,14 +40,15 @@ export function MapExperience({ panels, onChapterChange }: Props) {
       ScrollTrigger.getById('map-story')?.kill();
       ctx?.revert();
 
+      const activeChapters = storyChapters.filter((ch) => ch.id !== 'home');
       const mapStage = viewport.querySelector<HTMLElement>('[data-map-stage]');
-      const overlays = storyChapters.map((ch) =>
+      const overlays = activeChapters.map((ch) =>
         viewport.querySelector<HTMLElement>(`[data-overlay="${ch.id}"]`)
       );
-      const emergeNodes = storyChapters.map((ch) =>
+      const emergeNodes = activeChapters.map((ch) =>
         viewport.querySelector<HTMLElement>(`[data-emerge="${ch.id}"]`)
       );
-      const mapNodes = storyChapters.map((ch) =>
+      const mapNodes = activeChapters.map((ch) =>
         viewport.querySelector<HTMLElement>(`[data-map-node="${ch.id}"]`)
       );
 
@@ -75,15 +76,15 @@ export function MapExperience({ panels, onChapterChange }: Props) {
             invalidateOnRefresh: true,
             onUpdate: (self) => {
               const idx = Math.min(
-                storyChapters.length - 1,
-                Math.floor(self.progress * storyChapters.length)
+                activeChapters.length - 1,
+                Math.floor(self.progress * activeChapters.length)
               );
-              onChapterChange?.(storyChapters[idx]?.id ?? 'about');
+              onChapterChange?.(activeChapters[idx]?.id ?? 'about');
             },
           },
         });
 
-        storyChapters.forEach((chapter, index) => {
+        activeChapters.forEach((chapter, index) => {
           const overlay = overlays[index];
           const emerge = emergeNodes[index];
           const mapNode = mapNodes[index];
@@ -183,7 +184,7 @@ export function MapExperience({ panels, onChapterChange }: Props) {
 
         <div
           data-map-stage
-          className="absolute inset-3 z-[5] overflow-hidden rounded-[28px] border border-[var(--color-line)] bg-[var(--color-cream)] shadow-[var(--shadow-pop)] md:inset-5 md:left-[300px] md:rounded-[32px]"
+          className="absolute inset-3 z-[5] origin-center scale-[0.82] overflow-hidden bg-transparent md:inset-5 md:left-[300px]"
         >
           <div className="canvas-grid-soft pointer-events-none absolute inset-0 z-0" aria-hidden />
 
@@ -241,7 +242,9 @@ export function MapExperience({ panels, onChapterChange }: Props) {
           ))}
         </div>
 
-        {storyChapters.map((ch) => (
+        {storyChapters
+          .filter((ch) => ch.id !== 'home')
+          .map((ch) => (
           <div
             key={`emerge-${ch.id}`}
             data-emerge={ch.id}
@@ -252,7 +255,9 @@ export function MapExperience({ panels, onChapterChange }: Props) {
           </div>
         ))}
 
-        {storyChapters.map((ch) => (
+        {storyChapters
+          .filter((ch) => ch.id !== 'home')
+          .map((ch) => (
           <div
             key={`overlay-${ch.id}`}
             id={ch.id}
@@ -269,7 +274,9 @@ export function MapExperience({ panels, onChapterChange }: Props) {
         className="map-scroll-track relative"
         style={{ height: `${storyChapters.length * CHAPTER_VH}vh` }}
       >
-        {storyChapters.map((ch) => (
+        {storyChapters
+          .filter((ch) => ch.id !== 'home')
+          .map((ch) => (
           <div
             key={ch.id}
             className="map-anchor"

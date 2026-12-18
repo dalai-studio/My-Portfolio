@@ -26,7 +26,6 @@ export function HeroSection() {
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (reduceMotion) {
       setTypedText(TYPED_HEADLINE);
-      setIsDone(true);
       setStep(STORY_POINTS.length);
       return;
     }
@@ -80,14 +79,13 @@ export function HeroSection() {
       }}
     >
       <div className="sticky top-0 flex h-[100dvh] items-center justify-center overflow-hidden">
-        {/* Morphing Orange Canvas -> Pill (fades out as MapExperience takes over) */}
+        {/* Morphing Orange Canvas -> Pill (glides up to top node position) */}
         <div
-          className="relative flex h-full w-full items-start overflow-hidden bg-[#EC963E] px-6 pb-10 pt-24 text-white transition-[border-radius,opacity] duration-150 md:pl-[320px] md:pr-12 md:pt-16"
+          className="relative flex h-full w-full items-start overflow-hidden bg-[#EC963E] px-6 pb-10 pt-24 text-white transition-[border-radius] duration-150 md:pl-[320px] md:pr-12 md:pt-16"
           style={{
-            transform: `perspective(1200px) rotateX(${morph * 5}deg) scale(${scale})`,
+            transform: `translateY(${-morph * 36}vh) perspective(1200px) rotateX(${morph * 5}deg) scale(${scale})`,
             borderRadius: `${radius}px`,
             transformOrigin: 'center center',
-            opacity: morph > 0.75 ? Math.max(0, 1 - (morph - 0.75) * 4) : 1,
           }}
         >
           {/* Full-screen story text (fades out as it shrinks into pill) */}
@@ -100,9 +98,8 @@ export function HeroSection() {
             </p>
 
             <h1
-              className={`mb-6 max-w-[16ch] text-[clamp(2.2rem,4.6vw,3.8rem)] font-bold leading-[1.08] tracking-[-0.03em] transition-colors duration-500 ${
-                step > 0 ? 'text-white/55' : 'text-white'
-              }`}
+              className={`mb-6 max-w-[16ch] text-[clamp(2.2rem,4.6vw,3.8rem)] font-bold leading-[1.08] tracking-[-0.03em] transition-colors duration-500 ${step > 0 ? 'text-white/55' : 'text-white'
+                }`}
             >
               {typedText}
             </h1>
@@ -113,11 +110,10 @@ export function HeroSection() {
                 return (
                   <p
                     key={idx}
-                    className={`max-w-[44ch] text-[clamp(1.05rem,1.6vw,1.35rem)] font-bold leading-[1.35] tracking-[-0.01em] text-white transition-all duration-500 ${
-                      visible
-                        ? 'translate-y-0 opacity-100'
-                        : 'pointer-events-none translate-y-6 opacity-0'
-                    }`}
+                    className={`max-w-[44ch] text-[clamp(1.05rem,1.6vw,1.35rem)] font-bold leading-[1.35] tracking-[-0.01em] text-white transition-all duration-500 ${visible
+                      ? 'translate-y-0 opacity-100'
+                      : 'pointer-events-none translate-y-6 opacity-0'
+                      }`}
                   >
                     {point}
                   </p>
@@ -131,7 +127,7 @@ export function HeroSection() {
             className="pointer-events-none absolute inset-0 flex items-center justify-center transition-opacity duration-200"
             style={{ opacity: Math.max(0, (morph - 0.35) * 1.6) }}
           >
-            <span className="text-[clamp(1.6rem,3vw,2.6rem)] font-bold tracking-[-0.02em] text-white">
+            <span className="text-[clamp(4.5rem,9vw,7.5rem)] font-bold tracking-[-0.03em] text-white">
               Who is Biswanath?
             </span>
           </div>
